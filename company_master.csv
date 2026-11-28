@@ -1,0 +1,81 @@
+company_id,company_name,ticker,sector,industry,country,region,revenue_musd_base
+C001,Aether Resources,AETH48,Energy,Energy,Chile,Latin America,76877.39559280025
+C002,Boreal Digital,BORE59,Information Technology,Information Technology,Australia,Asia-Pacific,364.3187578012303
+C003,Cascade Grid,CASC49,Utilities,Utilities,Saudi Arabia,Middle East & Africa,93548.05292648863
+C004,Delta Engineering,DELT37,Industrials,Industrials,United States,North America,6980.804357736605
+C005,Ember Media,EMBE23,Communication Services,Communication Services,South Africa,Middle East & Africa,50.0
+C006,Forge Utilities,FORG35,Utilities,Utilities,Chile,Latin America,119711.7396455255
+C007,Glacier Consumer,GLAC74,Consumer Staples,Consumer Staples,United States,North America,200.22145505957064
+C008,Horizon Digital,HORI45,Information Technology,Information Technology,China,Asia-Pacific,905.2085394791843
+C009,Ironclad Industries,IRON77,Industrials,Industrials,Mexico,North America,7046.6795686756595
+C010,Jade Goods,JADE79,Consumer Staples,Consumer Staples,Sweden,Europe,733.0463954391067
+C011,Kinetic Mining,KINE86,Materials,Materials,Japan,Asia-Pacific,3754.86832284017
+C012,Lumen Capital,LUME47,Financials,Financials,India,Asia-Pacific,214.61968424468398
+C013,Meridian Materials,MERI79,Materials,Materials,India,Asia-Pacific,5893.572002375036
+C014,Nexus Mining,NEXU74,Materials,Materials,South Africa,Middle East & Africa,11735.935352298184
+C015,Orbit Health,ORBI30,Health Care,Health Care,South Africa,Middle East & Africa,177.60495838695408
+C016,Pinnacle Systems,PINN23,Information Technology,Information Technology,Brazil,Latin America,160.67037137888784
+C017,Quantum Retail,QUAN57,Consumer Discretionary,Consumer Discretionary,Chile,Latin America,1096.3503204988187
+C018,Ridge Retail,RIDG18,Consumer Discretionary,Consumer Discretionary,Canada,North America,1467.0363371099836
+C019,Summit Media,SUMM64,Communication Services,Communication Services,South Africa,Middle East & Africa,65.3992764884955
+C020,Titan Power,TITA94,Utilities,Utilities,United States,North America,88880.93547126751
+C021,Unity Medical,UNIT23,Health Care,Health Care,Canada,North America,648.1503897536545
+C022,Vanguard Retail,VANG91,Consumer Discretionary,Consumer Discretionary,Chile,Latin America,624.5072924603944
+C023,Willow Bio,WILL25,Health Care,Health Care,United Kingdom,Europe,896.5759657410631
+C024,Zenith Medical,ZENI23,Health Care,Health Care,Chile,Latin America,330.0545570201747
+C025,Apex Utilities,APEX66,Utilities,Utilities,Mexico,North America,46181.29198476736
+C026,Beacon Communications,BEAC45,Communication Services,Communication Services,Mexico,North America,798.1608911794747
+C027,Crest Brands,CRES38,Consumer Discretionary,Consumer Discretionary,Sweden,Europe,1998.7197217634657
+C028,Drift Packaging,DRIF29,Consumer Staples,Consumer Staples,Germany,Europe,603.0764320345414
+C029,Echo Systems,ECHO41,Information Technology,Information Technology,Netherlands,Europe,50.0
+C030,Flux Grid,FLUX14,Utilities,Utilities,Brazil,Latin America,162269.11131607209
+C031,Grove Pharma,GROV37,Health Care,Health Care,Colombia,Latin America,1634.4562283479472
+C032,Harbor Power,HARB54,Energy,Energy,United Arab Emirates,Middle East & Africa,25311.970007252585
+C033,Aether Telecom,AETH97,Communication Services,Communication Services,France,Europe,160.50020719796674
+C034,Boreal Engineering,BORE15,Industrials,Industrials,Netherlands,Europe,2513.433436477599
+C035,Cascade Media,CASC73,Communication Services,Communication Services,Chile,Latin America,456.75799041897017
+C036,Delta Retail,DELT45,Consumer Discretionary,Consumer Discretionary,United Arab Emirates,Middle East & Africa,1725.180526524785
+C037,Ember Materials,EMBE39,Materials,Materials,United Arab Emirates,Middle East & Africa,22862.79778761588
+C038,Forge Bank,FORG80,Financials,Financials,Canada,North America,50.0
+C039,Glacier Engineering,GLAC78,Industrials,Industrials,South Korea,Asia-Pacific,3172.1533738942994
+C040,Horizon Medical,HORI68,Health Care,Health Care,Colombia,Latin America,658.5822253257165
+C041,Ironclad Holdings,IRON71,Financials,Financials,Germany,Europe,322.3461532015122
+C042,Jade Engineering,JADE75,Industrials,Industrials,Japan,Asia-Pacific,3371.4966884050164
+C043,Kinetic Holdings,KINE50,Financials,Financials,China,Asia-Pacific,50.0
+C044,Lumen Systems,LUME77,Industrials,Industrials,India,Asia-Pacific,2492.8656351598906
+C045,Meridian Foods,MERI20,Consumer Staples,Consumer Staples,Mexico,North America,376.7867974889085
+C046,Nexus Health,NEXU37,Health Care,Health Care,Saudi Arabia,Middle East & Africa,755.9855397511965
+C047,Orbit Tech,ORBI24,Information Technology,Information Technology,Japan,Asia-Pacific,569.0406263720378
+C048,Pinnacle Tech,PINN90,Information Technology,Information Technology,Canada,North America,50.0
+C049,Quantum Bio,QUAN53,Health Care,Health Care,United States,North America,542.2998649300231
+C050,Ridge Health,RIDG19,Health Care,Health Care,Sweden,Europe,355.97499694959265
+C051,Summit Engineering,SUMM80,Industrials,Industrials,Mexico,North America,2222.8360777330527
+C052,Titan Capital,TITA33,Financials,Financials,China,Asia-Pacific,300.11032333488015
+C053,Unity Power,UNIT66,Energy,Energy,United States,North America,20300.27566485032
+C054,Vanguard Financial,VANG19,Financials,Financials,South Africa,Middle East & Africa,50.0
+C055,Willow Group,WILL30,Consumer Discretionary,Consumer Discretionary,United Arab Emirates,Middle East & Africa,214.11597098397192
+C056,Zenith Software,ZENI47,Information Technology,Information Technology,Japan,Asia-Pacific,50.0
+C057,Apex Packaging,APEX23,Consumer Staples,Consumer Staples,Australia,Asia-Pacific,3232.9673316860644
+C058,Beacon Consumer,BEAC41,Consumer Discretionary,Consumer Discretionary,Japan,Asia-Pacific,379.51936128846216
+C059,Crest Engineering,CRES69,Industrials,Industrials,United Arab Emirates,Middle East & Africa,3039.5813395512528
+C060,Drift Financial,DRIF83,Financials,Financials,France,Europe,50.0
+C061,Echo Consumer,ECHO58,Consumer Discretionary,Consumer Discretionary,Saudi Arabia,Middle East & Africa,1543.4527575166276
+C062,Flux Retail,FLUX45,Consumer Discretionary,Consumer Discretionary,Sweden,Europe,313.64228845078276
+C063,Grove Holdings,GROV63,Financials,Financials,South Africa,Middle East & Africa,50.0
+C064,Harbor Software,HARB53,Information Technology,Information Technology,United States,North America,50.0
+C065,Aether Packaging,AETH92,Consumer Staples,Consumer Staples,China,Asia-Pacific,442.2787587264367
+C066,Boreal Power,BORE84,Utilities,Utilities,Mexico,North America,113277.66847417133
+C067,Cascade Power,CASC58,Utilities,Utilities,Brazil,Latin America,147139.32215773358
+C068,Delta Brands,DELT25,Consumer Discretionary,Consumer Discretionary,Sweden,Europe,1067.0947327680785
+C069,Ember Pharma,EMBE64,Health Care,Health Care,Chile,Latin America,129.9218809254241
+C070,Forge Pharma,FORG65,Health Care,Health Care,Canada,North America,50.0
+C071,Glacier Mining,GLAC93,Materials,Materials,Australia,Asia-Pacific,19474.814347597996
+C072,Horizon Engineering,HORI76,Industrials,Industrials,Saudi Arabia,Middle East & Africa,6584.056243299918
+C073,Ironclad Materials,IRON38,Materials,Materials,France,Europe,4791.175096568812
+C074,Jade Group,JADE48,Consumer Discretionary,Consumer Discretionary,South Africa,Middle East & Africa,687.8663901041341
+C075,Kinetic Retail,KINE79,Consumer Discretionary,Consumer Discretionary,Chile,Latin America,3328.2312014171516
+C076,Lumen Systems,LUME69,Industrials,Industrials,Germany,Europe,5318.140495000974
+C077,Meridian Power,MERI46,Utilities,Utilities,India,Asia-Pacific,33549.10398746468
+C078,Nexus Systems,NEXU14,Industrials,Industrials,South Africa,Middle East & Africa,3168.739245125352
+C079,Orbit Health,ORBI36,Health Care,Health Care,Mexico,North America,275.75878586870704
+C080,Pinnacle Retail,PINN91,Consumer Discretionary,Consumer Discretionary,Saudi Arabia,Middle East & Africa,2577.9339894389814

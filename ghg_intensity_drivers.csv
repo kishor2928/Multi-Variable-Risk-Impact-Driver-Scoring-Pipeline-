@@ -1,0 +1,21 @@
+feature,importance
+revenue_musd,1.2001561144012518
+energy_consumption_mwh,0.2329820293332764
+employees,0.13605229591929555
+board_independence_pct,0.05811571557221335
+water_consumption_m3,0.040696772395164546
+sector_Information Technology,0.02950610983586593
+safety_trir,0.01670849606057428
+sector_Financials,0.01053805228421462
+female_workforce_pct,0.00520791362091689
+region_North America,0.0013119652487365056
+sector_Health Care,0.001129911724707696
+region_Europe,0.0010210606323147594
+sector_Industrials,0.00025625287220931714
+region_Latin America,0.00011257551578810106
+sector_Consumer Staples,3.702351876914515e-05
+sector_Materials,8.487213632949835e-06
+sector_Energy,1.579774795283188e-06
+sector_Consumer Discretionary,1.3022316881272643e-06
+sector_Utilities,1.0098851353908719e-06
+region_Middle East & Africa,-3.099854796114373e-05
